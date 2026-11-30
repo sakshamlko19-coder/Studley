@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Studley AI">
+  <defs>
+    <linearGradient id="brand" x1="9" y1="7" x2="56" y2="59" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9B89FF"/>
+      <stop offset="1" stop-color="#6854E8"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="19" fill="url(#brand)"/>
+  <path d="M32 13.5 35.8 27l13.7 5-13.7 4.7L32 51l-3.8-14.3L14.5 32l13.7-5L32 13.5Z" fill="#fff"/>
+  <circle cx="49.5" cy="15.5" r="3" fill="#E5DEFF"/>
+</svg>
